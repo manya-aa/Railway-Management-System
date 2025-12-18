@@ -1,23 +1,14 @@
 package railway;
 
 public class Train {
-    private String trainId;
+    private int trainId;
     private String name;
     private String source;
     private String destination;
     private int totalSeats;
     private int availableSeats;
 
-Train(){
-    trainId="";
-    name="";
-    source="";
-    destination="";
-    totalSeats=0;
-    availableSeats=-1;
-}
-
-    Train(String trainId,String name,String source,String destination,int totalSeats,int availableSeats){
+    Train(int trainId,String name,String source,String destination,int totalSeats,int availableSeats){
         this.trainId=trainId;
         this.name=name;
         this.source=source;
@@ -26,11 +17,11 @@ Train(){
         this.availableSeats=availableSeats;
     }
 
-    public String getTrainId() {
+    public int getTrainId() {
         return trainId;
     }
 
-    public void setTrainId(String trainId) {
+    public void setTrainId(int trainId) {
         this.trainId = trainId;
     }
 

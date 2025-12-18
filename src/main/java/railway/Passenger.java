@@ -3,10 +3,10 @@ package railway;
 public class Passenger {
     private int passengerId;
     private String name;
-    private short age;
+    private int age;
     private char gender;
 
-Passenger(int passengerId,String name,short age,char gender){
+Passenger(int passengerId,String name,int age,char gender){
     this.passengerId=passengerId;
     this.name=name;
     this.age=age;
@@ -36,11 +36,11 @@ Passenger(){
         this.name = name;
     }
 
-    public short getAge() {
+    public int getAge() {
         return age;
     }
 
-    public void setAge(short age) {
+    public void setAge(int age) {
         this.age = age;
     }
 
